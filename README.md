@@ -38,6 +38,17 @@ access to organisational information.
 | Year | 2026 |
 | Status | In Development |
 
+## Application Showcase
+
+### Customised ERPNext Desktop
+
+![LERA CORE Desktop](desktop.JPG)
+
+*Customised enterprise workspace featuring integrated
+business applications, internal communication,
+scheduling and recruitment functionality.*
+
+---
 ## System Architecture
 
 ```mermaid
